@@ -1,0 +1,37 @@
+body {
+  background: rgb(0 0 0 / 0.9);
+  color: white;
+}
+
+.head {
+  height: 3vh;
+  height: 3dvh;
+  text-align: center;
+}
+
+.main {
+  height: 92vh;
+  height: 92dvh;
+  overflow-y: auto;
+  text-align: center;
+}
+
+.foot {
+  height: 3vh;
+  height: 3dvh;
+  text-align: center;
+}
+
+input {
+  background: black;
+  color: white;
+  width: 95vw;
+  width: 95dvw;
+  border-style: solid;
+  border-radius: 12px;
+  border-color: black;
+}
+
+button {
+
+}
